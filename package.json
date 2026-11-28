@@ -1,0 +1,87 @@
+{
+  "name": "gameplay-tiktok-publisher",
+  "version": "2.0.0",
+  "description": "Complete pipeline for gameplay series publishing to TikTok/Reels/Shorts with platform-specific optimization, visual assets, native captions, trending audio, scheduler connectors, genre templates, visual calendar, and multi-language support",
+  "main": "src/index.js",
+  "bin": {
+    "gtp": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "build:pkg": "npx pkg . --targets node18-linux,node18-macos,node18-win --output dist/gtp --public-packages \"*\"",
+    "build:esbuild": "npx esbuild src/bin.js --platform=node --target=node18 --format=cjs --bundle --external:node-canvas --outfile=dist/gtp-bundle.js && npx pkg dist/gtp-bundle.js --targets node18-linux,node18-macos,node18-win --output dist/gtp",
+    "lint": "eslint src/",
+    "docs": "jsdoc -c jsdoc.json",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "gaming",
+    "tiktok",
+    "reels",
+    "shorts",
+    "content-creation",
+    "social-media",
+    "automation",
+    "gameplay",
+    "video-publishing"
+  ],
+  "author": "vicecityclipe1",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vicecityclipe1/gameplay-tiktok-publisher.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vicecityclipe1/gameplay-tiktok-publisher/issues"
+  },
+  "homepage": "https://github.com/vicecityclipe1/gameplay-tiktok-publisher#readme",
+  "dependencies": {
+    "docx": "^8.5.0",
+    "csv-writer": "^1.6.0",
+    "ics": "^2.44.0",
+    "node-fetch": "^3.3.2",
+    "ffprobe-static": "^3.1.0",
+    "fluent-ffmpeg": "^2.1.2",
+    "node-canvas": "^2.9.0",
+    "chalk": "^5.3.0",
+    "inquirer": "^9.2.0",
+    "glob": "^10.3.0",
+    "js-yaml": "^4.1.0",
+    "qrcode": "^1.5.3",
+    "axios": "^1.6.0",
+    "form-data": "^4.0.0",
+    "sharp": "^0.33.0",
+    "commander": "^12.0.0",
+    "csv-reader": "^1.0.0",
+    "googleapis": "^134.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "pkg": "^5.8.0",
+    "eslint": "^8.56.0",
+    "jsdoc": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "pkg": {
+    "assets": [
+      "templates/**/*",
+      "genres/**/*",
+      "locales/**/*",
+      "connectors/**/*",
+      "src/**/*",
+      "gtp",
+      "gtp.cmd"
+    ],
+    "targets": [
+      "node18-linux-x64",
+      "node18-macos-x64",
+      "node18-win-x64"
+    ],
+    "outputPath": "dist"
+  }
+}

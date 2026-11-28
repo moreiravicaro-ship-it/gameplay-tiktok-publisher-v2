@@ -1,0 +1,104 @@
+{
+  "genre": "fighting",
+  "displayName": "Fighting",
+  "description": "Fighting games: Street Fighter, Tekken, Guilty Gear, Mortal Kombat, King of Fighters, Dragon Ball FighterZ, Super Smash Bros",
+  "colorScheme": { "primary": "#E74C3C", "secondary": "#C0392B", "accent": "#F39C12", "bg": "#1A0A0A" },
+  "arcs": [
+    {
+      "name": "PRIMEIRA LUTA / PERSONAGEM",
+      "emoji": "🔴",
+      "start": 1,
+      "end": 5,
+      "objective": "Character selection, first match, basic controls, first combo, training mode",
+      "templates": {
+        "tiktok": "{hook} 🥊\n\nPrimeira luta em {gameName}: {resumo} - Main: {character}\n\nParte {parte}/{total} | Série Fighting completa 👇\n\n#{hashtags}",
+        "reels": "{hook} 🥊\n\nPrimeira luta em {gameName}: {resumo} - Main: {character}\n\nParte {parte}/{total} | Série completa no perfil 👇\n\n#{hashtags}",
+        "shorts": { "title": "{hook} {gameName} Fighting", "description": "Primeira luta em {gameName}: {resumo} - Main: {character}\n\nParte {parte}/{total}\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Qual personagem você maina? 🎭", "Stick ou pad? 🎮", "Salva pra não perder! 💾", "Já sabe o motion? 📖", "Online ou offline? 🌐"],
+        "reels": ["Qual seu main? 👇", "Comenta 'FIGHT' se tá acompanhando 🥊", "Manda pro amigo de versus 📲", "Qual estilo: rushdown/zoner? 🏃‍♂️", "Salva pra ver o combo 💾"],
+        "shorts": ["Qual character escolheria? 👇", "Inscreva-se pra mais fighting! 🔔", "Like se ama versus ❤️", "Comenta seu main 👇", "Ativa o sininho 🔔"]
+      }
+    },
+    {
+      "name": "COMBOS / TECH / FRAME DATA",
+      "emoji": "🟠",
+      "start": 6,
+      "end": 15,
+      "objective": "Combos, frame data, cancels, okizeme, mixups, defense, meter management",
+      "templates": {
+        "tiktok": "{mecanica} ⚡\n\nCombo que mata: {detalhe} - {character} - {damage}DMG\n\nParte {parte}/{total}\n\n#{hashtags}",
+        "reels": "{mecanica} ⚡\n\nCombo que mata: {detalhe} - {character} - {damage}DMG\n\nParte {parte}/{total} | Série no perfil 👇\n\n#{hashtags}",
+        "shorts": { "title": "{mecanica} {gameName}", "description": "Combo que mata: {detalhe} - {character} - {damage}DMG\n\nParte {parte}/{total}\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Já acertou esse combo? 🎯", "Qual BnB do seu main? 📖", "Frame perfect? ⚡", "Meter: gasta ou guarda? 💰", "Execution: fácil/difícil? 🎮"],
+        "reels": ["Qual combo você usa? 👇", "Treina no lab e me conta 🎮", "Marca quem precisa de damage 📲", "Qual tech essencial? ⚡", "Comenta seu BnB 👇"],
+        "shorts": ["Qual combo broken? 👇", "Comenta seu BnB ⚡", "Like pra mais techs 👍", "Frame perfect? ⚡", "Salva pra treinar 💾"]
+      }
+    },
+    {
+      "name": "RANKED / TOURNEY / CLIMAX",
+      "emoji": "🟡",
+      "start": 16,
+      "end": 25,
+      "objective": "Ranked climb, tournament sets, grand finals, comebacks, mental game, adaptation",
+      "templates": {
+        "tiktok": "{climax} 🏆\n\nGRAND FINALS: {consequencia} - {character} vs {opponent}\n\nParte {parte}/{total}\n\nSem spoilers do winner! 🤐\n\n#{hashtags}",
+        "reels": "{climax} 🏆\n\nGRAND FINALS: {consequencia} - {character} vs {opponent}\n\nParte {parte}/{total}\n\nMão suou? 😅\n\n#{hashtags}",
+        "shorts": { "title": "{climax} Grand Finals {gameName}", "description": "GRAND FINALS: {consequencia} - {character} vs {opponent}\n\nParte {parte}/{total}\n\nMão suou? 😅\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Faria o mesmo? 🤔", "Qual read salvou? 🧠", "Já fez reverse OCV? 🏆", "Tilt: como controla? 😤", "Meta: qual tier list? 📊"],
+        "reels": ["Qual sua reação? 😱😂", "Comenta o set 👇", "Marca quem PRECISA ver 📲", "Qual matchup pior? ⚔️", "Estratégia final: 👇"],
+        "shorts": ["Faria o comeback? 👇", "Qual final mais épica? 🏆", "Inscreva-se pro próximo! 🔔", "Sua read: 👇", "Marca o rival 📲"]
+      }
+    },
+    {
+      "name": "MASTERY / LAB / FRAME PERFECT",
+      "emoji": "🟢",
+      "start": 26,
+      "end": 35,
+      "objective": "Frame perfect setups, option selects, TOD combos, character mastery, lab monsters",
+      "templates": {
+        "tiktok": "{tensao} 💎\n\nFRAME PERFECT: {detalhe} - {character} - {frames}f\n\nParte {parte}/{total}\n\nQuem labou: 'LAB' 👇\n\n#{hashtags}",
+        "reels": "{tensao} 💎\n\nFRAME PERFECT: {detalhe} - {character} - {frames}f\n\nParte {parte}/{total}\n\nJá acertou no jogo? 🎯\n\n#{hashtags}",
+        "shorts": { "title": "{tensao} Frame Perfect {gameName}", "description": "FRAME PERFECT: {detalhe} - {character} - {frames}f\n\nParte {parte}/{total}\n\nJá acertou? 🎯\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Já acertou no real? 🎯", "Horas de lab? ⏱️", "Option select: conhece? 🔄", "TOD: qual character? 💀", "Próximo tech? 🗳️"],
+        "reels": ["Seu tech favorito? 👇", "Lab monster confirmado? 🧪", "Build do setup: 🎮", "Próximo character? 🗳️", "Compartilha o setup 📲"],
+        "shorts": ["Quantas horas lab? 👇", "Ativa o sininho! 🔔", "Obrigado por assistir! ❤️", "Frame perfect? ⚡", "Inscreva-se! 🔔"]
+      }
+    },
+    {
+      "name": "COMUNIDADE / PATCH / EVERGREEN",
+      "emoji": "🔵",
+      "start": 36,
+      "end": 46,
+      "objective": "Patch notes, tier lists, character guides, community tournaments, similar games, legacy",
+      "templates": {
+        "tiktok": "{evergreen} 💎\n\nTIER LIST PATCH {version}: {character} - {tier} - {reason}\n\nParte {parte}/{total} (FINAL)\n\nSalva pra consultar! 💾\n\n#{hashtags}",
+        "reels": "{evergreen} 💎\n\nTIER LIST PATCH {version}: {character} - {tier} - {reason}\n\nParte {parte}/{total} (FINAL)\n\nObrigado pelas lutas! ❤️ Segue @vicecityclipe1\n\n#{hashtags}",
+        "shorts": { "title": "{evergreen} {gameName} Tier List", "description": "TIER LIST PATCH {version}: {character} - {tier} - {reason}\n\nParte {parte}/{total} (FINAL)\n\nObrigado! ❤️\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Salva essa tier list! 💾", "Concorda com o tier? 👇", "Quer guia de matchup? 🗳️", "Já foi em major? 🏆", "Compartilha no local 📲"],
+        "reels": ["Seu main subiu/desceu? 💾", "Compartilha com o versus 📲", "Segue pra mais fighting! 🥊", "Próximo guia? 🗳️", "Salva pra consultar 💾"],
+        "shorts": ["Qual próximo jogo? 👇", "Inscreva-se pra mais! 🔔", "Obrigado! ❤️", "Qual tech salvou? 👇", "Like se ajudou 👍"]
+      }
+    }
+  ],
+  "hashtags": {
+    "core": ["#FightingGames", "#FGC", "#Versus", "#Gaming", "#Gameplay", "#StreetFighter", "#Tekken"],
+    "niche": ["#ComboGuide", "#FrameData", "#HitConfirm", "#Okizeme", "#Mixup", "#TOD", "#OptionSelect", "#Ranked", "#Tournament", "#LabMonster", "#Execution", "#Matchup"],
+    "platform": {
+      "tiktok": ["#FightingTikTok", "#SF6", "#Tekken8", "#GGST", "#MK1", "#DBFZ"],
+      "reels": ["#FightingReels", "#FGCReels", "#GamingReels"],
+      "shorts": ["#FightingShorts", "#FGCShorts", "#GamingShorts"]
+    }
+  },
+  "keywords": ["fighting game", "combo", "frame data", "hit confirm", "okizeme", "mixup", "TOD", "option select", "ranked", "tournament", "lab", "execution", "matchup", "tier list", "patch", "main", "character", "cancel", "special", "super"],
+  "audioVibe": "High-energy rock/metal, character themes, stage music, announcer calls, hit sounds, crowd hype, victory themes, tension builds, character select screen"
+}

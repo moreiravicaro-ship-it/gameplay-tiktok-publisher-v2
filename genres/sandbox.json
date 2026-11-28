@@ -1,0 +1,104 @@
+{
+  "genre": "sandbox",
+  "displayName": "Sandbox / Open World Creative",
+  "description": "Sandbox games: Minecraft, Terraria, No Man's Sky, Valheim, Subnautica, The Forest, Raft, Grounded, Teardown, Garry's Mod",
+  "colorScheme": { "primary": "#2ECC71", "secondary": "#27AE60", "accent": "#F39C12", "bg": "#0D2E0D" },
+  "arcs": [
+    {
+      "name": "PRIMEIRO DIA / BASE INICIAL",
+      "emoji": "🔴",
+      "start": 1,
+      "end": 5,
+      "objective": "First day/night, first shelter, first tools, resource gathering, survival basics",
+      "templates": {
+        "tiktok": "{hook} 🏠\n\nPrimeiro dia em {gameName}: {resumo} - Base: {base}\n\nParte {parte}/{total} | Série Sandbox completa 👇\n\n#{hashtags}",
+        "reels": "{hook} 🏠\n\nPrimeiro dia em {gameName}: {resumo} - Base: {base}\n\nParte {parte}/{total} | Série completa no perfil 👇\n\n#{hashtags}",
+        "shorts": { "title": "{hook} {gameName} Sandbox", "description": "Primeiro dia em {gameName}: {resumo} - Base: {base}\n\nParte {parte}/{total}\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Qual sua primeira base? 🏠", "Modo: survival/creative/hardcore? ⚔️", "Salva pra não perder! 💾", "Primeiro recurso: madeira/pedra? ⛏️", "Solo ou multiplayer? 🤝"],
+        "reels": ["Como foi seu primeiro dia? 👇", "Comenta 'SANDBOX' se tá acompanhando 🌲", "Manda pro amigo construtor 📲", "Bioma inicial: floresta/deserto? 🌵", "Salva pra ver a mega base 💾"],
+        "shorts": ["Qual primeira base? 👇", "Inscreva-se pra mais sandbox! 🔔", "Like se ama construir ❤️", "Comenta seu bioma 👇", "Ativa o sininho 🔔"]
+      }
+    },
+    {
+      "name": "EXPLORAÇÃO / RECURSOS / TECH TREE",
+      "emoji": "🟠",
+      "start": 6,
+      "end": 15,
+      "objective": "Cave mining, biomes, progression, crafting trees, vehicles, automation, farms",
+      "templates": {
+        "tiktok": "{mecanica} ⛏️\n\nFarm automático que muda tudo: {detalhe} - {resource}\n\nParte {parte}/{total}\n\n#{hashtags}",
+        "reels": "{mecanica} ⛏️\n\nFarm automático que muda tudo: {detalhe} - {resource}\n\nParte {parte}/{total} | Série no perfil 👇\n\n#{hashtags}",
+        "shorts": { "title": "{mecanica} {gameName}", "description": "Farm automático que muda tudo: {detalhe} - {resource}\n\nParte {parte}/{total}\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Já fez esse farm? 🌾", "Qual bioma favorito? 🌍", "Redstone/command blocks? ⚡", "Veículo: barco/elytra/carro? 🚤", "Achou estrutura rara? 🏰"],
+        "reels": ["Qual farm você faria? 👇", "Testa e me conta 🎮", "Marca quem precisa de ferro 📲", "Qual dimensão? 🌌", "Comenta sua progressão 👇"],
+        "shorts": ["Qual farm essencial? 👇", "Comenta sua progressão ⛏️", "Like pra mais farms 👍", "Redstone expert? ⚡", "Salva pra construir 💾"]
+      }
+    },
+    {
+      "name": "MEGA BUILDS / BOSS FIGHTS / DIMENSÕES",
+      "emoji": "🟡",
+      "start": 16,
+      "end": 25,
+      "objective": "Mega bases, boss fights (Ender Dragon, Wither, Elder Guardian), new dimensions, achievements",
+      "templates": {
+        "tiktok": "{climax} 🏰\n\nMEGA BASE: {consequencia} - Bloco: {block} - Tempo: {time}h\n\nParte {parte}/{total}\n\nSem spoilers da dimensão! 🤐\n\n#{hashtags}",
+        "reels": "{climax} 🏰\n\nMEGA BASE: {consequencia} - Bloco: {block} - Tempo: {time}h\n\nParte {parte}/{total}\n\nQuantas horas? 😱\n\n#{hashtags}",
+        "shorts": { "title": "{climax} Mega Build {gameName}", "description": "MEGA BASE: {consequencia} - Bloco: {block} - Tempo: {time}h\n\nParte {parte}/{total}\n\nQuantas horas? 😱\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Quantas horas na base? ⏱️", "Qual boss mais difícil? 👹", "Já foi no The End/Nether? 🌌", "Creative ou survival build? 🎨", "Compartilha seu mundo! 🌍"],
+        "reels": ["Sua maior build? 👇", "Comenta o boss fight 👇", "Marca quem PRECISA ver 📲", "Quantos blocos? 🧱", "Dimensão favorita? 🌌"],
+        "shorts": ["Faria essa base? 👇", "Qual boss é o pior? 👹", "Inscreva-se pro fim! 🔔", "Sua build: 👇", "Marca o squad 📲"]
+      }
+    },
+    {
+      "name": "HARDCORE / SPEEDRUN / DESAFIOS",
+      "emoji": "🟢",
+      "start": 26,
+      "end": 35,
+      "objective": "Hardcore mode, speedruns, challenge runs (one chunk, skyblock, no crafting table), multiplayer servers",
+      "templates": {
+        "tiktok": "{tensao} 💀\n\nHARDCORE DAY {day}: {consequencia} - Coração: {hp}❤️\n\nParte {parte}/{total}\n\nSobreviveria? 👇\n\n#{hashtags}",
+        "reels": "{tensao} 💀\n\nHARDCORE DAY {day}: {consequencia} - Coração: {hp}❤️\n\nParte {parte}/{total}\n\nQuantos dias você aguenta? 👇\n\n#{hashtags}",
+        "shorts": { "title": "{tensao} Hardcore {gameName}", "description": "HARDCORE DAY {day}: {consequencia} - Coração: {hp}❤️\n\nParte {parte}/{total}\n\nQuantos dias? 👇\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Quantos dias hardcore? 💀", "Já fez speedrun? ⏱️", "Desafio: one chunk/skyblock? 🧱", "Multiplayer: SMP/Anarchy? 🤝", "Próximo desafio? 🗳️"],
+        "reels": ["Seu recorde hardcore? 👇", "Comenta o desafio 👇", "Marca quem morreria no dia 1 📲", "Qual seed? 🌱", "Estratégia de sobrevivência: 👇"],
+        "shorts": ["Quantos dias? 👇", "Ativa o sininho! 🔔", "Obrigado por assistir! ❤️", "Hardcore ou creative? 🎮", "Inscreva-se! 🔔"]
+      }
+    },
+    {
+      "name": "COMUNIDADE / MODS / EVERGREEN",
+      "emoji": "🔵",
+      "start": 36,
+      "end": 46,
+      "objective": "Best mods/modpacks, community showcases, redstone tutorials, building tips, server recommendations, updates",
+      "templates": {
+        "tiktok": "{evergreen} 💎\n\nMOD ESSENCIAL: {dica} - Muda completamente o {gameName}\n\nParte {parte}/{total} (FINAL)\n\nSalva pra instalar! 💾\n\n#{hashtags}",
+        "reels": "{evergreen} 💎\n\nMOD ESSENCIAL: {dica} - Muda completamente o {gameName}\n\nParte {parte}/{total} (FINAL)\n\nObrigado pelo mundo! ❤️ Segue @vicecityclipe1\n\n#{hashtags}",
+        "shorts": { "title": "{evergreen} {gameName} Mods", "description": "MOD ESSENCIAL: {dica} - Muda completamente o {gameName}\n\nParte {parte}/{total} (FINAL)\n\nObrigado! ❤️\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Salva esse mod! 💾", "Qual modpack você joga? 📦", "Quer guia de redstone? 🗳️", "Já entrou no servidor? 🤝", "Compartilha sua build 📲"],
+        "reels": ["Qual mod essencial? 💾", "Compartilha com o builder 📲", "Segue pra mais sandbox! 🌲", "Próximo guia? 🗳️", "Salva pra consultar 💾"],
+        "shorts": ["Qual próximo jogo? 👇", "Inscreva-se pra mais! 🔔", "Obrigado! ❤️", "Qual mod salvou? 👇", "Like se ajudou 👍"]
+      }
+    }
+  ],
+  "hashtags": {
+    "core": ["#Sandbox", "#OpenWorld", "#Creative", "#Gaming", "#Gameplay", "#Minecraft", "#Terraria"],
+    "niche": ["#Redstone", "#AutoFarm", "#MegaBuild", "#HardcoreMode", "#Speedrun", "#Skyblock", "#OneChunk", "#ModShowcase", "#ServerLife", "#SurvivalGuide"],
+    "platform": {
+      "tiktok": ["#SandboxTikTok", "#MinecraftTikTok", "#TerrariaTikTok", "#ValheimTikTok", "#NoMansSky"],
+      "reels": ["#SandboxReels", "#MinecraftReels", "#BuildingReels", "#GamingReels"],
+      "shorts": ["#SandboxShorts", "#MinecraftShorts", "#BuildingShorts", "#GamingShorts"]
+    }
+  },
+  "keywords": ["sandbox", "survival", "creative", "hardcore", "redstone", "farm", "mega base", "boss", "dimension", "biome", "crafting", "building", "automation", "speedrun", "challenge", "mod", "modpack", "server", "multiplayer"],
+  "audioVibe": "Calm ambient, cave sounds, building music, night danger tracks, boss themes, victory jingles, peaceful daytime, nether/end ambience"
+}

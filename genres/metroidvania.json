@@ -1,0 +1,104 @@
+{
+  "genre": "metroidvania",
+  "displayName": "Metroidvania",
+  "description": "Metroidvania games: Hollow Knight, Ori, Metroid Dread, Castlevania, Blasphemous, Axiom Verge, Ender Lilies, Bloodstained, Prince of Persia: The Lost Crown",
+  "colorScheme": { "primary": "#1ABC9C", "secondary": "#16A085", "accent": "#F39C12", "bg": "#0A2E2E" },
+  "arcs": [
+    {
+      "name": "PRIMEIRA ÁREA / HABILIDADE INICIAL",
+      "emoji": "🔴",
+      "start": 1,
+      "end": 5,
+      "objective": "First area, movement basics, first ability (dash/double jump), first boss, map mechanics",
+      "templates": {
+        "tiktok": "{hook} 🗺️\n\nPrimeira área em {gameName}: {resumo} - Habilidade: {ability}\n\nParte {parte}/{total} | Série Metroidvania completa 👇\n\n#{hashtags}",
+        "reels": "{hook} 🗺️\n\nPrimeira área em {gameName}: {resumo} - Habilidade: {ability}\n\nParte {parte}/{total} | Série completa no perfil 👇\n\n#{hashtags}",
+        "shorts": { "title": "{hook} {gameName} Metroidvania", "description": "Primeira área em {gameName}: {resumo} - Habilidade: {ability}\n\nParte {parte}/{total}\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Qual habilidade você quer primeiro? 🏃‍♂️", "Já se perdeu no mapa? 🗺️", "Salva pra não perder! 💾", "Primeiro boss: morreu? 💀", "Estilo: exploração/combate? ⚔️"],
+        "reels": ["Qual habilidade essencial? 👇", "Comenta 'VANIA' se tá acompanhando 🗺️", "Manda pro amigo que ama 2D 📲", "Mapa: útil ou confuso? 🗺️", "Salva pra ver o mundo 💾"],
+        "shorts": ["Qual habilidade quer? 👇", "Inscreva-se pra mais vania! 🔔", "Like se ama 2D ❤️", "Comenta seu progresso 👇", "Ativa o sininho 🔔"]
+      }
+    },
+    {
+      "name": "NOVAS HABILIDADES / BACKTRACKING",
+      "emoji": "🟠",
+      "start": 6,
+      "end": 15,
+      "objective": "New abilities (wall jump, dash, grapple), backtracking to old areas, sequence breaks, movement tech",
+      "templates": {
+        "tiktok": "{mecanica} 🔓\n\nHabilidade que abre tudo: {detalhe} - Área: {area}\n\nParte {parte}/{total}\n\n#{hashtags}",
+        "reels": "{mecanica} 🔓\n\nHabilidade que abre tudo: {detalhe} - Área: {area}\n\nParte {parte}/{total} | Série no perfil 👇\n\n#{hashtags}",
+        "shorts": { "title": "{mecanica} {gameName}", "description": "Habilidade que abre tudo: {detalhe} - Área: {area}\n\nParte {parte}/{total}\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Já fez sequence break? 🚀", "Qual movimento favorito? 🏃‍♂️", "Backtracking: chato ou legal? 🔄", "Achou segredo cedo? 🥚", "Movement tech: aprendeu? 🤸"],
+        "reels": ["Qual habilidade mudou o jogo? 👇", "Testa o sequence break 🎮", "Marca quem travou aqui 📲", "Qual área voltou? 🗺️", "Comenta seu route 👇"],
+        "shorts": ["Qual habilidade top? 👇", "Comenta seu route 🏃‍♂️", "Like pra mais techs 👍", "Sequence break? 🚀", "Salva pra tentar 💾"]
+      }
+    },
+    {
+      "name": "BOSSES / ÁREAS DIFÍCEIS / WHITE PALACE",
+      "emoji": "🟡",
+      "start": 16,
+      "end": 25,
+      "objective": "Major bosses, difficult platforming sections (White Palace, Path of Pain), combat trials, lore bosses",
+      "templates": {
+        "tiktok": "{climax} 👑\n\nBOSS/ÁREA: {boss} - {consequencia} - Tentativas: {attempts}\n\nParte {parte}/{total}\n\nSem spoilers do final! 🤐\n\n#{hashtags}",
+        "reels": "{climax} 👑\n\nBOSS/ÁREA: {boss} - {consequencia} - Tentativas: {attempts}\n\nParte {parte}/{total}\n\nMão tremeu? 😅\n\n#{hashtags}",
+        "shorts": { "title": "{climax} {boss} {gameName}", "description": "BOSS/ÁREA: {boss} - {consequencia} - Tentativas: {attempts}\n\nParte {parte}/{total}\n\nMão tremeu? 😅\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Quantas tentativas? 🔢", "Já fez Path of Pain? 🌸", "Boss mais difícil? 👹", "Charms/equips usados? 🎒", "Teoria do lore? 📜"],
+        "reels": ["Quantas mortes? 💀", "Comenta a luta 👇", "Marca quem PRECISA ver 📲", "Qual charm build? 🎒", "Estratégia: 👇"],
+        "shorts": ["Quantas tentativas? 👇", "Qual boss/área pior? 👹", "Inscreva-se pro final! 🔔", "Sua build: 👇", "Marca o squad 📲"]
+      }
+    },
+    {
+      "name": "FINAL / TRUE ENDING / 112% / GODMASTER",
+      "emoji": "🟢",
+      "start": 26,
+      "end": 35,
+      "objective": "True ending, 100%/112% completion, all charms/abilities, Godmaster/Godhome, pantheons, speedrun",
+      "templates": {
+        "tiktok": "{tensao} 🏆\n\n112% / TRUE ENDING: {consequencia} - Tempo: {time}h\n\nParte {parte}/{total}\n\nQuem platinou: 'PLATINA' 👇\n\n#{hashtags}",
+        "reels": "{tensao} 🏆\n\n112% / TRUE ENDING: {consequencia} - Tempo: {time}h\n\nParte {parte}/{total}\n\nPantheon of Hallownight? 🏛️\n\n#{hashtags}",
+        "shorts": { "title": "{tensao} 112% {gameName}", "description": "112% / TRUE ENDING: {consequencia} - Tempo: {time}h\n\nParte {parte}/{total}\n\nPantheon completado? 🏛️\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Quantas horas pro 112%? ⏱️", "Já fez Pantheon of Hallownight? 🏛️", "Speedrun: qual tempo? ⏱️", "Todos os charms? 🦋", "Próxima vania? 🗳️"],
+        "reels": ["Seu tempo 112%? 👇", "Platina confirmado? ✅", "Build pro Pantheon? 🎒", "Próxima Metroidvania? 🗳️", "Compartilha o save 📲"],
+        "shorts": ["Quantas horas? 👇", "Ativa o sininho! 🔔", "Obrigado por assistir! ❤️", "Pantheon feito? 🏛️", "Inscreva-se! 🔔"]
+      }
+    },
+    {
+      "name": "GUIAS / SPEEDRUN / MODS / EVERGREEN",
+      "emoji": "🔵",
+      "start": 36,
+      "end": 46,
+      "objective": "Movement guides, boss strats, charm builds, speedrun routes, randomizer, mods, similar games",
+      "templates": {
+        "tiktok": "{evergreen} 💎\n\nGUIA {boss/area}: {dica} - Save {time}s no speedrun\n\nParte {parte}/{total} (FINAL)\n\nSalva pra consultar! 💾\n\n#{hashtags}",
+        "reels": "{evergreen} 💎\n\nGUIA {boss/area}: {dica} - Save {time}s no speedrun\n\nParte {parte}/{total} (FINAL)\n\nObrigado pela jornada! ❤️ Segue @vicecityclipe1\n\n#{hashtags}",
+        "shorts": { "title": "{evergreen} {gameName} Guide", "description": "GUIA {boss/area}: {dica} - Save {time}s no speedrun\n\nParte {parte}/{total} (FINAL)\n\nObrigado! ❤️\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Salva esse guia! 💾", "Qual boss/area falta? 👇", "Quer guia de randomizer? 🗳️", "Já fez any%? ⏱️", "Compartilha no speedrun 📲"],
+        "reels": ["Quantos segundos salvou? 💾", "Compartilha com o runner 📲", "Segue pra mais vania! 🗺️", "Próximo guia? 🗳️", "Salva pra consultar 💾"],
+        "shorts": ["Qual próximo jogo? 👇", "Inscreva-se pra mais! 🔔", "Obrigado! ❤️", "Qual strat salvou? 👇", "Like se ajudou 👍"]
+      }
+    }
+  ],
+  "hashtags": {
+    "core": ["#Metroidvania", "#Metroid", "#Castlevania", "#HollowKnight", "#Ori", "#Gaming", "#Gameplay"],
+    "niche": ["#MovementTech", "#SequenceBreak", "#Backtracking", "#BossRush", "#Pantheon", "#TrueEnding", "#112Percent", "#Speedrun", "#Charms", "#MapCompletion", "#WallJump", "#Dash"],
+    "platform": {
+      "tiktok": ["#MetroidvaniaTikTok", "#HollowKnightTikTok", "#OriTikTok", "#MetroidDread", "#Blasphemous"],
+      "reels": ["#MetroidvaniaReels", "#HollowKnightReels", "#GamingReels"],
+      "shorts": ["#MetroidvaniaShorts", "#HollowKnightShorts", "#GamingShorts"]
+    }
+  },
+  "keywords": ["metroidvania", "backtracking", "ability", "movement", "boss", "sequence break", "map", "exploration", "true ending", "completionist", "pantheon", "godmaster", "speedrun", "charms", "wall jump", "dash", "grapple"],
+  "audioVibe": "Atmospheric ambient, boss themes, area themes, upgrade jingles, save point music, silent protagonist, lore whispers, victory themes, pale court music"
+}

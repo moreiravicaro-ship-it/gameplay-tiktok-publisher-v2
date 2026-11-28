@@ -1,0 +1,104 @@
+{
+  "genre": "rpg",
+  "displayName": "RPG",
+  "description": "Role-playing games: Baldur's Gate, Witcher, Final Fantasy, Persona, Dragon Age, Cyberpunk, Starfield, Elder Scrolls",
+  "colorScheme": { "primary": "#9B59B6", "secondary": "#8E44AD", "accent": "#F1C40F", "bg": "#1B0A2E" },
+  "arcs": [
+    {
+      "name": "CRIAÇÃO & PRIMEIROS PASSOS",
+      "emoji": "🔴",
+      "start": 1,
+      "end": 5,
+      "objective": "Character creation, primeira escolha, tutorial, primeiro combate, primeira quest",
+      "templates": {
+        "tiktok": "{hook} ✨\n\nMeu {classe} em {gameName}: {resumo}\n\nParte {parte}/{total} | Série RPG completa 👇\n\n#{hashtags}",
+        "reels": "{hook} ✨\n\nMeu {classe} em {gameName}: {resumo}\n\nParte {parte}/{total} | Série completa no perfil 👇\n\n#{hashtags}",
+        "shorts": { "title": "{hook} {gameName} RPG", "description": "Meu {classe} em {gameName}: {resumo}\n\nParte {parte}/{total}\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Qual classe/raça você escolheria? 🎭", "Já jogou o anterior? 👇", "Salva pra não perder a build! 💾", "Roleplay ou min-max? 🎲", "Qual background? 📜"],
+        "reels": ["Qual build você faria? 👇", "Comenta 'RPG' se tá acompanhando ⚔️", "Manda pro amigo que ama lore 📲", "Qual romance você quer? ❤️", "Salva pra ver a build final 💾"],
+        "shorts": ["Qual classe escolheria? 👇", "Inscreva-se pra mais RPG! 🔔", "Like se ama RPG ❤️", "Comenta sua build 👇", "Ativa o sininho 🔔"]
+      }
+    },
+    {
+      "name": "EXPLORAÇÃO & QUESTS",
+      "emoji": "🟠",
+      "start": 6,
+      "end": 15,
+      "objective": "World building, side quests, companions, dialogue choices, exploration rewards",
+      "templates": {
+        "tiktok": "{mecanica} 🌍\n\nEscolha que muda tudo: {detalhe}\n\nParte {parte}/{total}\n\n#{hashtags}",
+        "reels": "{mecanica} 🌍\n\nEscolha que muda tudo: {detalhe}\n\nParte {parte}/{total} | Série no perfil 👇\n\n#{hashtags}",
+        "shorts": { "title": "{mecanica} {gameName}", "description": "Escolha que muda tudo: {detalhe}\n\nParte {parte}/{total}\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["O que você escolheria? 🤔", "Qual companion favorito? 🤝", "Já fez essa quest? 👇", "Good/evil/neutral? 😇😈", "Segredo que achou? 🥚"],
+        "reels": ["Qual escolha você faria? 👇", "Testa o outro final e me conta 🎮", "Marca quem ama lore 📲", "Qual romance? ❤️", "Comenta sua build 👇"],
+        "shorts": ["Qual escolha faria? 👇", "Comenta sua build ⚔️", "Like pra mais lore 👍", "Good ou evil? 😇😈", "Salva pra decidir 💾"]
+      }
+    },
+    {
+      "name": "COMBATE & BUILDS",
+      "emoji": "🟡",
+      "start": 16,
+      "end": 25,
+      "objective": "Boss fights, build showcase, synergy, difficulty spikes, respec moments",
+      "templates": {
+        "tiktok": "{climax} ⚔️\n\nBOSS: {boss_name} - Build: {build} - {consequencia}\n\nParte {parte}/{total}\n\nSem spoilers da story! 🤐\n\n#{hashtags}",
+        "reels": "{climax} ⚔️\n\nBOSS: {boss_name} - Build: {build} - {consequencia}\n\nParte {parte}/{total}\n\nQual sua build? 👇\n\n#{hashtags}",
+        "shorts": { "title": "{climax} {boss_name} {gameName}", "description": "BOSS: {boss_name} - Build: {build} - {consequencia}\n\nParte {parte}/{total}\n\nQual sua build? 👇\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Qual sua build? 📊", "Já respecou? 🔄", "Dificuldade: normal/hard? ⚙️", "Companion que carregou? 🤝", "Teoria do final? 📜"],
+        "reels": ["Mostra sua build! 📊", "Comenta a estratégia 👇", "Marca quem tá travado 📲", "Qual skill tree? 🌳", "Lore theory: 👇"],
+        "shorts": ["Qual build você usa? 👇", "Qual boss mais difícil? ⚔️", "Inscreva-se pro final! 🔔", "Sua estratégia: 👇", "Marca o party 📲"]
+      }
+    },
+    {
+      "name": "RETA FINAL & ESCOLHAS FINAIS",
+      "emoji": "🟢",
+      "start": 26,
+      "end": 35,
+      "objective": "Final act, major choices, endings, companion resolutions, epilogue",
+      "templates": {
+        "tiktok": "{tensao} 🏁\n\nESCOLHA FINAL: {consequencia} - Ending: {ending}\n\nParte {parte}/{total}\n\nQual ending você quer? 👇\n\n#{hashtags}",
+        "reels": "{tensao} 🏁\n\nESCOLHA FINAL: {consequencia} - Ending: {ending}\n\nParte {parte}/{total}\n\nQual ending você escolheu? 👇\n\n#{hashtags}",
+        "shorts": { "title": "{tensao} Final Choice {gameName}", "description": "ESCOLHA FINAL: {consequencia} - Ending: {ending}\n\nParte {parte}/{total}\n\nQual ending? 👇\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Qual ending escolheu? 🤔", "Chorou no final? 😭", "Vai fazer New Game+? ♾️", "Melhor companion? 🤝", "Nota pro jogo? ⭐"],
+        "reels": ["Seu ending? 👇", "New Game+ confirmado? ♾️", "Build final nos comentários 📊", "Platina/100%? 🏆", "Próximo RPG? 🗳️"],
+        "shorts": ["Qual ending? 👇", "Ativa o sininho! 🔔", "Obrigado por assistir! ❤️", "Chorou? 😭😂", "Inscreva-se! 🔔"]
+      }
+    },
+    {
+      "name": "PÓS-JOGO / GUIAS EVERGREEN",
+      "emoji": "🔵",
+      "start": 36,
+      "end": 46,
+      "objective": "Build guides, all endings, companion guides, secret locations, DLC prep, mod showcases",
+      "templates": {
+        "tiktok": "{evergreen} 💎\n\nGUIA COMPLETO: {dica} - Para {situacao}\n\nParte {parte}/{total} (FINAL)\n\nSalva pra consultar! 💾\n\n#{hashtags}",
+        "reels": "{evergreen} 💎\n\nGUIA COMPLETO: {dica} para {situacao}\n\nParte {parte}/{total} (FINAL)\n\nObrigado pela jornada! ❤️ Segue @vicecityclipe1\n\n#{hashtags}",
+        "shorts": { "title": "{evergreen} {gameName} Guia", "description": "GUIA COMPLETO: {dica} para {situacao}\n\nParte {parte}/{total} (FINAL)\n\nObrigado! ❤️\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Salva esse guia! 💾", "Qual build faltou? 👇", "Quer guia de DLC? 🗳️", "Achou todos os finais? 🏁", "Compartilha com party 📲"],
+        "reels": ["Qual dica salvou seu run? 💾", "Compartilha com quem tá perdido 📲", "Segue pra mais RPG! ⚔️", "Qual próximo guia? 🗳️", "Salva pra consultar 💾"],
+        "shorts": ["Qual próximo jogo? 👇", "Inscreva-se pra mais! 🔔", "Obrigado! ❤️", "Qual build salvou? 👇", "Like se ajudou 👍"]
+      }
+    }
+  ],
+  "hashtags": {
+    "core": ["#RPG", "#RolePlayingGame", "#Gaming", "#Gameplay", "#Story"],
+    "niche": ["#BuildGuide", "#CharacterBuild", "#ChoicesMatter", "#CompanionGuide", "#AllEndings", "#NewGamePlus", "#LoreDeepDive", "#SideQuests", "#RomanceOptions", "#MinMax"],
+    "platform": {
+      "tiktok": ["#RpgTikTok", "#BaldursGate3", "#Cyberpunk2077", "#Witcher3"],
+      "reels": ["#RpgReels", "#StoryReels", "#GamingReels"],
+      "shorts": ["#RpgShorts", "#StoryShorts", "#GamingShorts"]
+    }
+  },
+  "keywords": ["build", "choice", "companion", "romance", "ending", "new game plus", "lore", "quest", "character creation", "respec", "min-max", "roleplay"],
+  "audioVibe": "Fantasy orchestral, ambient, emotional piano, battle themes, tavern music, victory themes"
+}

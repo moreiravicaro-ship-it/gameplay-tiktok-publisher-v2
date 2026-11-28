@@ -1,0 +1,104 @@
+{
+  "genre": "roguelike",
+  "displayName": "Roguelike / Roguelite",
+  "description": "Roguelike games: Hades, Dead Cells, Risk of Rain, Slay the Spire, Binding of Isaac, Enter the Gungeon, Vampire Survivors, Balatro, Rogue Legacy",
+  "colorScheme": { "primary": "#E67E22", "secondary": "#D35400", "accent": "#ECF0F1", "bg": "#2E1A0A" },
+  "arcs": [
+    {
+      "name": "PRIMEIRO RUN / MECÂNICA CORE",
+      "emoji": "🔴",
+      "start": 1,
+      "end": 5,
+      "objective": "First run, core loop, death mechanic, meta progression, first boss, unlock system",
+      "templates": {
+        "tiktok": "{hook} 🔄\n\nPrimeiro run em {gameName}: {resumo} - Build: {build}\n\nParte {parte}/{total} | Série Roguelike completa 👇\n\n#{hashtags}",
+        "reels": "{hook} 🔄\n\nPrimeiro run em {gameName}: {resumo} - Build: {build}\n\nParte {parte}/{total} | Série completa no perfil 👇\n\n#{hashtags}",
+        "shorts": { "title": "{hook} {gameName} Roguelike", "description": "Primeiro run em {gameName}: {resumo} - Build: {build}\n\nParte {parte}/{total}\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Qual arma/character você escolheu? ⚔️", "Já morreu no primeiro boss? 💀", "Salva pra não perder! 💾", "Roguelike ou roguelite? 🔄", "Meta progression: entendeu? 📈"],
+        "reels": ["Qual sua primeira build? 👇", "Comenta 'ROGUE' se tá acompanhando 🔄", "Manda pro amigo que rage quit 📲", "Qual unlock primeiro? 🔓", "Salva pra ver o clear 💾"],
+        "shorts": ["Qual character/arma? 👇", "Inscreva-se pra mais rogue! 🔔", "Like se ama runs ❤️", "Comenta seu clear 👇", "Ativa o sininho 🔔"]
+      }
+    },
+    {
+      "name": "BUILDS / SYNERGIAS / POWER SPIKES",
+      "emoji": "🟠",
+      "start": 6,
+      "end": 15,
+      "objective": "Item combos, synergies, broken builds, god runs, curse management, rarity tiers",
+      "templates": {
+        "tiktok": "{mecanica} ⚡\n\nSynergy quebrada: {detalhe} - {items} = {damage}DMG\n\nParte {parte}/{total}\n\n#{hashtags}",
+        "reels": "{mecanica} ⚡\n\nSynergy quebrada: {detalhe} - {items} = {damage}DMG\n\nParte {parte}/{total} | Série no perfil 👇\n\n#{hashtags}",
+        "shorts": { "title": "{mecanica} {gameName}", "description": "Synergy quebrada: {detalhe} - {items} = {damage}DMG\n\nParte {parte}/{total}\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Já achou essa synergy? 💎", "Qual item essencial? 🎒", "Build: melee/ranged/magic? ⚔️", "Curse: vale a pena? 👿", "RNG abençoou? 🎲"],
+        "reels": ["Qual build você faria? 👇", "Testa e me conta 🎮", "Marca quem precisa de dano 📲", "Qual synergy favorita? 💫", "Comenta seu god run 👇"],
+        "shorts": ["Qual build broken? 👇", "Comenta seu god run ⚡", "Like pra mais builds 👍", "RNG god? 🎲", "Salva pra tentar 💾"]
+      }
+    },
+    {
+      "name": "BOSS RUSH / ASCENSION / HIGH HEAT",
+      "emoji": "🟡",
+      "start": 16,
+      "end": 25,
+      "objective": "Final bosses, ascension levels, heat/pact levels, true endings, secret bosses, speedrun strats",
+      "templates": {
+        "tiktok": "{climax} 👑\n\nASCENSION {level} CLEAR: {consequencia} - Time: {time}\n\nParte {parte}/{total}\n\nSem spoilers do true ending! 🤐\n\n#{hashtags}",
+        "reels": "{climax} 👑\n\nASCENSION {level} CLEAR: {consequencia} - Time: {time}\n\nParte {parte}/{total}\n\nJá fez heat máximo? 🔥\n\n#{hashtags}",
+        "shorts": { "title": "{climax} Ascension {gameName}", "description": "ASCENSION {level} CLEAR: {consequencia} - Time: {time}\n\nParte {parte}/{total}\n\nHeat máximo? 🔥\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Qual maior ascension/heat? 🔥", "Já viu o true ending? 👁️", "Boss mais difícil? 👹", "Speedrun: qual tempo? ⏱️", "Teoria do lore? 📜"],
+        "reels": ["Seu maior heat? 👇", "Comenta o clear 👇", "Marca quem PRECISA ver 📲", "Qual boss secreto? 👹", "Estratégia final: 👇"],
+        "shorts": ["Qual seu maior heat? 👇", "True ending? 👁️", "Inscreva-se pro clear! 🔔", "Sua estratégia: 👇", "Marca o squad 📲"]
+      }
+    },
+    {
+      "name": "MASTERY / 100% / PLATINUM / CHALLENGES",
+      "emoji": "🟢",
+      "start": 26,
+      "end": 35,
+      "objective": "All achievements, platinum god, all characters, all items, challenge runs (no hit, low%, daily)",
+      "templates": {
+        "tiktok": "{tensao} 🏆\n\nPLATINUM/100%: {consequencia} - Runs: {runs} - Horas: {hours}h\n\nParte {parte}/{total}\n\nQual achievement faltou? 👇\n\n#{hashtags}",
+        "reels": "{tensao} 🏆\n\nPLATINUM/100%: {consequencia} - Runs: {runs} - Horas: {hours}h\n\nParte {parte}/{total}\n\nPlatinum god? 💎\n\n#{hashtags}",
+        "shorts": { "title": "{tensao} Platinum {gameName}", "description": "PLATINUM/100%: {consequencia} - Runs: {runs} - Horas: {hours}h\n\nParte {parte}/{total}\n\nPlatinum god? 💎\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Quantas runs pro 100%? 🔢", "Já fez no-hit? 🚫", "Daily challenge streak? 📅", "Modo mais difícil? 😈", "Próximo roguelike? 🗳️"],
+        "reels": ["Seu clear count? 👇", "100% confirmado? ✅", "Build favorita pro platinum? 💎", "Próximo roguelike? 🗳️", "Compartilha o save 📲"],
+        "shorts": ["Quantas runs? 👇", "Ativa o sininho! 🔔", "Obrigado por assistir! ❤️", "No-hit? 🚫", "Inscreva-se! 🔔"]
+      }
+    },
+    {
+      "name": "COMUNIDADE / MODS / DAILY / EVERGREEN",
+      "emoji": "🔵",
+      "start": 36,
+      "end": 46,
+      "objective": "Daily challenges, community mods, tier lists, patch notes, developer updates, similar games recommendations",
+      "templates": {
+        "tiktok": "{evergreen} 💎\n\nDAILY {date}: {dica} - Seed: {seed} - Clear? {clear}\n\nParte {parte}/{total} (FINAL)\n\nSalva pra tentar amanhã! 💾\n\n#{hashtags}",
+        "reels": "{evergreen} 💎\n\nDAILY {date}: {dica} - Seed: {seed} - Clear? {clear}\n\nParte {parte}/{total} (FINAL)\n\nObrigado pelas runs! ❤️ Segue @vicecityclipe1\n\n#{hashtags}",
+        "shorts": { "title": "{evergreen} {gameName} Daily", "description": "DAILY {date}: {dica} - Seed: {seed} - Clear? {clear}\n\nParte {parte}/{total} (FINAL)\n\nObrigado! ❤️\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Salva o daily! 💾", "Qual mod você recomenda? 📦", "Quer guia de character? 🗳️", "Já fez o daily de hoje? ☀️", "Compartilha seu clear 📲"],
+        "reels": ["Clear do daily? 💾", "Compartilha com o rogue 📲", "Segue pra mais runs! 🔄", "Próximo guia? 🗳️", "Salva pra consultar 💾"],
+        "shorts": ["Qual próximo jogo? 👇", "Inscreva-se pra mais! 🔔", "Obrigado! ❤️", "Daily clear? ☀️", "Like se ajudou 👍"]
+      }
+    }
+  ],
+  "hashtags": {
+    "core": ["#Roguelike", "#Roguelite", "#RoguelikeGame", "#Gaming", "#Gameplay", "#Hades", "#DeadCells"],
+    "niche": ["#GodRun", "#BrokenBuild", "#Synergy", "#Ascension", "#HeatLevel", "#TrueEnding", "#PlatinumGod", "#NoHit", "#Speedrun", "#DailyChallenge", "#RNG", "#Permadeath"],
+    "platform": {
+      "tiktok": ["#RoguelikeTikTok", "#HadesGame", "#DeadCellsGame", "#SlayTheSpire", "#VampireSurvivors"],
+      "reels": ["#RoguelikeReels", "#RogueliteReels", "#GamingReels"],
+      "shorts": ["#RoguelikeShorts", "#RogueliteShorts", "#GamingShorts"]
+    }
+  },
+  "keywords": ["roguelike", "roguelite", "permadeath", "run", "build", "synergy", "ascension", "heat", "pact", "boss", "clear", "god run", "broken", "meta progression", "unlock", "curse", "blessing", "daily", "seed", "platinum", "achievement", "no-hit", "speedrun"],
+  "audioVibe": "High-energy electronic, boss themes, victory fanfares, upgrade sounds, death sting, curse ambience, god run hype music, peaceful hub music"
+}

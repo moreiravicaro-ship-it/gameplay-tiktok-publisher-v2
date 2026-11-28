@@ -1,0 +1,120 @@
+name: Test & Lint
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [18.x, 20.x, 22.x]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run linter
+        run: npm run lint
+
+      - name: Run tests
+        run: npm test -- --coverage
+
+      - name: Upload coverage
+        uses: codecov/codecov-action@v4
+        if: matrix.node-version == '20.x'
+        with:
+          files: ./coverage/lcov.info
+          fail_ci_if_error: false
+
+      - name: Build CLI
+        run: npm run build
+
+      - name: Test CLI help
+        run: ./dist/gtp-linux --help
+
+      - name: Test CLI validate (dry run)
+        run: |
+          mkdir -p test-videos
+          echo "dummy" > test-videos/parte_1.mp4
+          ./dist/gtp-linux validate --input test-videos || true
+
+  test-genres:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      - run: npm ci
+      - name: Validate all genre templates
+        run: |
+          node -e "
+            const fs = require('fs');
+            const path = require('path');
+            const genresDir = path.join(process.cwd(), 'genres');
+            const files = fs.readdirSync(genresDir).filter(f => f.endsWith('.json'));
+            for (const file of files) {
+              const content = JSON.parse(fs.readFileSync(path.join(genresDir, file), 'utf-8'));
+              if (!content.genre || !content.arcs || content.arcs.length !== 5) {
+                console.error('Invalid genre:', file);
+                process.exit(1);
+              }
+              for (const arc of content.arcs) {
+                if (!arc.templates?.tiktok || !arc.templates?.reels || !arc.templates?.shorts) {
+                  console.error('Missing platform templates in:', file, arc.name);
+                  process.exit(1);
+                }
+              }
+            }
+            console.log('All', files.length, 'genre templates valid!');
+          "
+
+  test-locales:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      - run: npm ci
+      - name: Validate all locale files
+        run: |
+          node -e "
+            const fs = require('fs');
+            const path = require('path');
+            const localesDir = path.join(process.cwd(), 'locales');
+            const files = fs.readdirSync(localesDir).filter(f => f.endsWith('.json'));
+            const required = ['platformSpecs', 'peakHours', 'crossPostStrategy', 'technicalSpecs', 'legal'];
+            for (const file of files) {
+              const content = JSON.parse(fs.readFileSync(path.join(localesDir, file), 'utf-8'));
+              for (const req of required) {
+                if (!content[req]) {
+                  console.error('Missing', req, 'in', file);
+                  process.exit(1);
+                }
+              }
+              // Check platform specs
+              for (const platform of ['tiktok', 'reels', 'shorts']) {
+                if (!content.platformSpecs[platform]) {
+                  console.error('Missing platform spec for', platform, 'in', file);
+                  process.exit(1);
+                }
+              }
+            }
+            console.log('All', files.length, 'locale files valid!');
+          "

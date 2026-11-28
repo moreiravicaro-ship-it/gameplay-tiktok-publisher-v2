@@ -1,0 +1,104 @@
+{
+  "genre": "sports",
+  "displayName": "Sports",
+  "description": "Sports games: FIFA/EA Sports FC, NBA 2K, MLB The Show, NHL, F1, Tennis, Golf, Wrestling (WWE 2K)",
+  "colorScheme": { "primary": "#27AE60", "secondary": "#229954", "accent": "#F39C12", "bg": "#0D1F0D" },
+  "arcs": [
+    {
+      "name": "PRIMEIRA PARTIDA / TIME INICIAL",
+      "emoji": "🔴",
+      "start": 1,
+      "end": 5,
+      "objective": "First match, team selection, controls, first goal/point, career mode start",
+      "templates": {
+        "tiktok": "{hook} ⚽\n\nPrimeira partida no {gameName}: {resumo} - Time: {team}\n\nParte {parte}/{total} | Série Sports completa 👇\n\n#{hashtags}",
+        "reels": "{hook} ⚽\n\nPrimeira partida no {gameName}: {resumo} - Time: {team}\n\nParte {parte}/{total} | Série completa no perfil 👇\n\n#{hashtags}",
+        "shorts": { "title": "{hook} {gameName} Sports", "description": "Primeira partida no {gameName}: {resumo} - Time: {team}\n\nParte {parte}/{total}\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Qual time você escolheria? 🏟️", "Carreira ou Ultimate Team? 💰", "Salva pra não perder! 💾", "Qual formação? ⚽", "Dificuldade: lendário? 🏆"],
+        "reels": ["Qual seu time do coração? 👇", "Comenta 'SPORTS' se tá acompanhando ⚽", "Manda pro squad do fut 📲", "Qual liga? 🏆", "Salva pra ver a temporada 💾"],
+        "shorts": ["Qual time escolheria? 👇", "Inscreva-se pra mais sports! 🔔", "Like se ama esporte ❤️", "Comenta seu time 👇", "Ativa o sininho 🔔"]
+      }
+    },
+    {
+      "name": "ULTIMATE TEAM / MYTEAM / FRANCHISE",
+      "emoji": "🟠",
+      "start": 6,
+      "end": 15,
+      "objective": "Squad building, packs, market, tactics, player evolution, seasons",
+      "templates": {
+        "tiktok": "{mecanica} 💰\n\nSquad que ganha títulos: {detalhe} - {player}\n\nParte {parte}/{total}\n\n#{hashtags}",
+        "reels": "{mecanica} 💰\n\nSquad que ganha títulos: {detalhe} - {player}\n\nParte {parte}/{total} | Série no perfil 👇\n\n#{hashtags}",
+        "shorts": { "title": "{mecanica} {gameName}", "description": "Squad que ganha títulos: {detalhe} - {player}\n\nParte {parte}/{total}\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Já tirou esse player? 🎁", "Qual ídolo no time? ⭐", "Táticas: contra-ataque/posse? ⚽", "Investimento: coins/fifa points? 💸", "Squad da semana: manda! 📸"],
+        "reels": ["Qual player você quer? 👇", "Abre pack e me conta 🎮", "Marca quem precisa de coins 📲", "Qual evolução? ⬆️", "Comenta seu squad 👇"],
+        "shorts": ["Qual player dos sonhos? 👇", "Comenta seu squad ⚽", "Like pra mais dicas 👍", "Meta ou fun? 🎮", "Salva pra montar 💾"]
+      }
+    },
+    {
+      "name": "PARTIDAS DECISIVAS / ONLINE",
+      "emoji": "🟡",
+      "start": 16,
+      "end": 25,
+      "objective": "Champions/Weekend League, finals, comebacks, penalties, rage quits, toxic opponents",
+      "templates": {
+        "tiktok": "{climax} 🏆\n\nFINAL DO WEEKEND LEAGUE: {consequencia} - {score}\n\nParte {parte}/{total}\n\nSem spoilers do resultado! 🤐\n\n#{hashtags}",
+        "reels": "{climax} 🏆\n\nFINAL DO WEEKEND LEAGUE: {consequencia} - {score}\n\nParte {parte}/{total}\n\nCoração na mão? 💓\n\n#{hashtags}",
+        "shorts": { "title": "{climax} Final {gameName}", "description": "FINAL DO WEEKEND LEAGUE: {consequencia} - {score}\n\nParte {parte}/{total}\n\nCoração na mão? 💓\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Faria o pênalti? ⚽", "Melhor finalização? 👇", "Já fez comeback? 📈", "Rage quitou? 😤", "Meta pro rank? 🏆"],
+        "reels": ["Qual sua finalização? 👇", "Comenta o gol mais bonito 👇", "Marca quem PRECISA ver 📲", "Qual rank você tá? 📊", "Estratégia: 👇"],
+        "shorts": ["Faria o gol? 👇", "Qual final mais tensa? 🏆", "Inscreva-se pro próximo! 🔔", "Sua reação: 👇", "Marca o squad 📲"]
+      }
+    },
+    {
+      "name": "TEMPORADA / TÍTULOS / LENDAS",
+      "emoji": "🟢",
+      "start": 26,
+      "end": 35,
+      "objective": "League titles, cups, promotions, record seasons, legend cards, hall of fame",
+      "templates": {
+        "tiktok": "{tensao} 🏆\n\nCAMPEÃO DA {league}: {consequencia} - Recorde: {record}\n\nParte {parte}/{total}\n\nQuantos títulos você tem? 👇\n\n#{hashtags}",
+        "reels": "{tensao} 🏆\n\nCAMPEÃO DA {league}: {consequencia} - Recorde: {record}\n\nParte {parte}/{total}\n\nQuantas taças na estante? 👇\n\n#{hashtags}",
+        "shorts": { "title": "{tensao} Champion {gameName}", "description": "CAMPEÃO DA {league}: {consequencia} - Recorde: {record}\n\nParte {parte}/{total}\n\nQuantos títulos? 👇\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Quantos títulos? 🏆", "Já zerou o modo carreira? 🎮", "Lenda favorita no time? ⭐", "Próximo desafio? 🗳️", "Nota pro jogo? ⭐"],
+        "reels": ["Seus títulos? 👇", "Carreira 100%? ✅", "Lenda no squad? ⭐", "Próximo jogo? 🗳️", "Compartilha a taça 📲"],
+        "shorts": ["Quantos títulos? 👇", "Ativa o sininho! 🔔", "Obrigado por assistir! ❤️", "Carreira completada? ✅", "Inscreva-se! 🔔"]
+      }
+    },
+    {
+      "name": "GUIAS / META / EVERGREEN",
+      "emoji": "🔵",
+      "start": 36,
+      "end": 46,
+      "objective": "Meta tactics, custom tactics, player reviews, trading methods, skill moves, set pieces",
+      "templates": {
+        "tiktok": "{evergreen} 💎\n\nMETA TACTIC: {dica} - Ganhe +{wins} vitórias/WL\n\nParte {parte}/{total} (FINAL)\n\nSalva pra testar! 💾\n\n#{hashtags}",
+        "reels": "{evergreen} 💎\n\nMETA TACTIC: {dica} - Ganhe +{wins} vitórias no Weekend League\n\nParte {parte}/{total} (FINAL)\n\nObrigado pela temporada! ❤️ Segue @vicecityclipe1\n\n#{hashtags}",
+        "shorts": { "title": "{evergreen} {gameName} Meta Guide", "description": "META TACTIC: {dica} - Ganhe +{wins} vitórias/WL\n\nParte {parte}/{total} (FINAL)\n\nObrigado! ❤️\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Salva essa tactic! 💾", "Qual player review falta? 👇", "Quer guia de trading? 🗳️", "Subiu de rank? 📈", "Compartilha no league 📲"],
+        "reels": ["Quantas vitórias a mais? 💾", "Compartilha com o squad 📲", "Segue pra mais sports! ⚽", "Próximo guia? 🗳️", "Salva pra consultar 💾"],
+        "shorts": ["Qual próximo jogo? 👇", "Inscreva-se pra mais! 🔔", "Obrigado! ❤️", "Qual tactic salvou? 👇", "Like se ajudou 👍"]
+      }
+    }
+  ],
+  "hashtags": {
+    "core": ["#Sports", "#Gaming", "#Gameplay", "#Esports", "#FIFA", "#NBA2K"],
+    "niche": ["#UltimateTeam", "#MyTeam", "#FranchiseMode", "#WeekendLeague", "#MetaTactics", "#CustomTactics", "#SkillMoves", "#SetPieces", "#TradingMethod", "#SquadBuilding"],
+    "platform": {
+      "tiktok": ["#SportsTikTok", "#FUT", "#NBA2KCommunity", "#EAFC"],
+      "reels": ["#SportsReels", "#FUTReels", "#GamingReels"],
+      "shorts": ["#SportsShorts", "#FUTShorts", "#GamingShorts"]
+    }
+  },
+  "keywords": ["ultimate team", "myteam", "franchise", "career mode", "weekend league", "champions", "meta", "tactics", "formation", "player review", "trading", "squad building", "skill moves", "comeback", "title"],
+  "audioVibe": "Stadium atmosphere, commentary samples, hype beats, victory chants, whistle, crowd roar, goal celebration"
+}

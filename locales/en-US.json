@@ -1,0 +1,170 @@
+{
+  "locale": "en-US",
+  "language": "English (US)",
+  "direction": "ltr",
+  "dateFormat": "MM/DD/YYYY",
+  "timeFormat": "HH:mm",
+  "currency": "USD",
+  "timezone": "America/New_York",
+  "platformNames": {
+    "tiktok": "TikTok",
+    "reels": "Reels",
+    "shorts": "Shorts"
+  },
+  "ui": {
+    "part": "Part",
+    "of": "of",
+    "total": "Total",
+    "valid": "Valid",
+    "warnings": "Warnings",
+    "errors": "Errors",
+    "pending": "Pending",
+    "scheduled": "Scheduled",
+    "published": "Published",
+    "failed": "Failed",
+    "dryRun": "Dry Run",
+    "generatedAt": "Generated at",
+    "schedule": "Schedule",
+    "guide": "Guide",
+    "assets": "Assets",
+    "captions": "Captions",
+    "audio": "Audio",
+    "calendar": "Calendar",
+    "connectors": "Connectors",
+    "genres": "Genres",
+    "locales": "Locales"
+  },
+  "captions": {
+    "tiktok_hook": "🎮 {gameName} - Part {part}",
+    "tiktok_content": "✨ Amazing detail you missed!",
+    "tiktok_outro": "👇 Comment + Follow @vicecityclipe1",
+    "reels_hook": "🎮 {gameName} - Part {part} | Full series on profile",
+    "reels_content": "✨ Most people missed this detail...",
+    "reels_outro": "👇 Comment 'SERIES' + Follow @vicecityclipe1",
+    "shorts_hook": "{gameName} Part {part}",
+    "shorts_content": "Pro tip few people know 🤫",
+    "shorts_outro": "Like + Subscribe! #Shorts"
+  },
+  "templates": {
+    "hook": "{hook} 🎮\n\n{gameName} never looked this {adjective}. In this cut: {summary}\n\nPart {part}/{total} | Full series on profile 👇\n\n#{hashtags}",
+    "content": "{mechanic} ⚡\n\nDetail 90% miss: {detail}\n\nPart {part}/{total} | Full series on profile 👇\n\n#{hashtags}",
+    "climax": "{climax} 😱\n\nCAN'T BELIEVE what happened...\n\n{consequence} — Part {part}/{total}\n\nNo spoilers in comments please! 🤐\n\n#{hashtags}",
+    "finale": "{tension} 🔥\n\nWE'RE IN THE FINAL STRETCH...\n\n{stakes} — Part {part}/{total}\n\nBeen here since part 1: comment 'SERIES' 👇\n\n#{hashtags}",
+    "evergreen": "{evergreen} 💎\n\nEVERGREEN CONTENT — Save for later! 💾\n\n{tip} — Part {part}/{total} (FINAL)\n\nThanks for following the whole series! ❤️\nFollow @vicecityclipe1 for more {gameName}\n\n#{hashtags}"
+  },
+  "ctas": {
+    "engagement": [
+      "What's your favorite part so far? 👇",
+      "Comment 'SERIES' if you've been here since part 1 🌴",
+      "What would you do differently in my place? 🤔",
+      "Tag the friend who NEEDS to see this 📲",
+      "Save so you don't miss the next one! 💾"
+    ],
+    "sharing": [
+      "Send to the squad playing {gameName} 🎮",
+      "Share to stories if you liked it! 📲",
+      "Send to the Discord group 🎮"
+    ],
+    "follow": [
+      "Follow @vicecityclipe1 for part {next} 👇",
+      "Full series on my profile 📁",
+      "Turn on notifications 🔔 so you don't miss anything"
+    ],
+    "gameSpecific": [
+      "{gameName} or {alternative}? 🗳️",
+      "Which {item} would you grab first? 🎒",
+      "Which {weapon} is your favorite? 🔫",
+      "Stealth or guns blazing? 🤫⚔️",
+      "What radio/music do you listen to? 🎵"
+    ],
+    "community": [
+      "Drop your theory in comments 👇",
+      "What Easter egg did you find? 🥚",
+      "Question about {gameName}? Ask away ❓"
+    ]
+  },
+  "hashtags": {
+    "core": ["#Gaming", "#Gameplay", "#VideoGames", "#Gamer", "#GamingCommunity"],
+    "platform": {
+      "tiktok": ["#GamingTikTok", "#GameplayTikTok", "#GamerLife", "#TikTokGaming"],
+      "reels": ["#GamingReels", "#GameplayReels", "#InstagramGaming", "#ReelsGaming"],
+      "shorts": ["#GamingShorts", "#GameplayShorts", "#YouTubeGaming", "#ShortsGaming"]
+    },
+    "niche": ["#GamingTips", "#GamingGuide", "#GamingSecrets", "#EasterEggs", "#LoreGaming", "#BuildGuide", "#ProTips", "#Walkthrough", "#LetsPlay", "#GameReview"]
+  },
+  "platformSpecs": {
+    "tiktok": {
+      "maxCaptionLength": 150,
+      "maxHashtagsPost": 5,
+      "hashtagsComment": "optional",
+      "coverRequired": false,
+      "nativeCaptionsRequired": true,
+      "loopRequired": false,
+      "maxDuration": 180,
+      "idealDuration": "15-60s",
+      "retentionTarget": "25% at 3s, 50% total",
+      "ctaNative": "Link in bio (10k+)",
+      "scheduler": "TikTok Creator Center"
+    },
+    "reels": {
+      "maxCaptionLength": 2200,
+      "maxHashtagsPost": 0,
+      "hashtagsComment": "10-15",
+      "coverRequired": true,
+      "nativeCaptionsRequired": true,
+      "loopRequired": false,
+      "maxDuration": 90,
+      "idealDuration": "15-90s",
+      "retentionTarget": "30% at 3s, 50% total",
+      "ctaNative": "Link sticker / Bio",
+      "scheduler": "Meta Business Suite"
+    },
+    "shorts": {
+      "maxCaptionLength": 5000,
+      "maxHashtagsPost": 0,
+      "hashtagsComment": "N/A",
+      "coverRequired": false,
+      "nativeCaptionsRequired": true,
+      "loopRequired": true,
+      "maxDuration": 60,
+      "idealDuration": "15-60s",
+      "retentionTarget": "50% total (CRITICAL)",
+      "ctaNative": "Pinned comment / Description",
+      "scheduler": "YouTube Studio"
+    }
+  },
+  "peakHours": {
+    "weekday": ["11:00", "15:00", "19:00", "22:00"],
+    "weekend": ["10:00", "13:00", "16:00", "19:00", "21:00"]
+  },
+  "crossPostStrategy": {
+    "order": ["tiktok", "reels", "shorts"],
+    "delays": {
+      "reels": 2.5,
+      "shorts": 5
+    }
+  },
+  "technicalSpecs": {
+    "resolution": "1080x1920",
+    "aspectRatio": "9:16",
+    "minBitrate": "8 Mbps",
+    "recommendedBitrate": "16 Mbps",
+    "codec": "H.264 High Profile / H.265",
+    "fps": [30, 60],
+    "audioCodec": "AAC",
+    "audioBitrate": "128kbps+",
+    "audioChannels": "stereo",
+    "loudness": "-14 LUFS",
+    "safeZones": {
+      "tiktok": { "bottom": 15, "sides": 5, "top": 10 },
+      "reels": { "bottom": 20, "sides": 5, "top": 8 },
+      "shorts": { "bottom": 25, "sides": 10, "top": 5 }
+    }
+  },
+  "legal": {
+    "copyrightWarning": "⚠️ NEVER use copyrighted music without license. Use: 1) Original gameplay audio 2) Platform official libraries 3) YouTube Audio Library (free) 4) Royalty-free music (Epidemic Sound, Artlist, etc.)",
+    "tikTokApiNote": "TikTok has NO public posting API. Use: Creator Center CSV upload, or third-party tools (Ayrshare, Buffer, Later, Metricool).",
+    "metaApiNote": "Instagram Reels requires Meta Graph API + App Review for 'instagram_content_publish'. Business/Creator account required.",
+    "youtubeApiNote": "YouTube Shorts via YouTube Data API v3. Shorts = vertical video ≤60s with #Shorts in title/description."
+  }
+}

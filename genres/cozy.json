@@ -1,0 +1,104 @@
+{
+  "genre": "cozy",
+  "displayName": "Cozy / Life Sim / Farming Sim",
+  "description": "Cozy games: Stardew Valley, Animal Crossing, Disney Dreamlight Valley, Coral Island, Sun Haven, Palia, Cozy Grove, Spiritfarer, Unpacking, A Little to the Left",
+  "colorScheme": { "primary": "#F8B500", "secondary": "#F39C12", "accent": "#E74C3C", "bg": "#FFF8E7" },
+  "arcs": [
+    {
+      "name": "PRIMEIRO DIA / CASA INICIAL",
+      "emoji": "🔴",
+      "start": 1,
+      "end": 5,
+      "objective": "First day, character creation, first house, first crops/fishing, meeting villagers, tutorial",
+      "templates": {
+        "tiktok": "{hook} 🏠\n\nPrimeiro dia em {gameName}: {resumo} - Casa: {house}\n\nParte {parte}/{total} | Série Cozy completa 👇\n\n#{hashtags}",
+        "reels": "{hook} 🏠\n\nPrimeiro dia em {gameName}: {resumo} - Casa: {house}\n\nParte {parte}/{total} | Série completa no perfil 👇\n\n#{hashtags}",
+        "shorts": { "title": "{hook} {gameName} Cozy", "description": "Primeiro dia em {gameName}: {resumo} - Casa: {house}\n\nParte {parte}/{total}\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Qual vila você escolheria? 🏘️", "Primeira cultura: nabo/tomate? 🌱", "Salva pra não perder! 💾", "Nome da fazenda/ilha? 📝", "Solo ou co-op? 🤝"],
+        "reels": ["Como foi seu primeiro dia? 👇", "Comenta 'COZY' se tá acompanhando 🌸", "Manda pro amigo que precisa relaxar 📲", "Primeiro villager fav? 👋", "Salva pra ver a fazenda 💾"],
+        "shorts": ["Qual primeiro crop? 👇", "Inscreva-se pra mais cozy! 🔔", "Like se ama relaxar ❤️", "Comenta seu vilager 👇", "Ativa o sininho 🔔"]
+      }
+    },
+    {
+      "name": "ROTINA / FARMING / DECORAÇÃO",
+      "emoji": "🟠",
+      "start": 6,
+      "end": 15,
+      "objective": "Daily routine, crop optimization, sprinklers, greenhouse, interior/exterior decorating, furniture, paths",
+      "templates": {
+        "tiktok": "{mecanica} 🌿\n\nLayout perfeito da fazenda: {detalhe} - Estação: {season}\n\nParte {parte}/{total}\n\n#{hashtags}",
+        "reels": "{mecanica} 🌿\n\nLayout perfeito da fazenda: {detalhe} - Estação: {season}\n\nParte {parte}/{total} | Série no perfil 👇\n\n#{hashtags}",
+        "shorts": { "title": "{mecanica} {gameName}", "description": "Layout perfeito da fazenda: {detalhe} - Estação: {season}\n\nParte {parte}/{total}\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Já fez esse layout? 🌾", "Qual decoração favorita? 🪑", "Estação favorita? 🌸☀️🍂❄️", "Sprinklers: quality/iridium? 💧", "Interior: mostre! 🏠"],
+        "reels": ["Qual seu layout? 👇", "Decora e me mostra 🎮", "Marca quem ama decorar 📲", "Tema da casa? 🏠", "Comenta sua rotina 👇"],
+        "shorts": ["Qual layout você faria? 👇", "Comenta sua decoração 🏠", "Like pra mais dicas 👍", "Estação fav? 🌸☀️🍂❄️", "Salva pra copiar 💾"]
+      }
+    },
+    {
+      "name": "RELACIONAMENTOS / EVENTOS / CORAÇÕES",
+      "emoji": "🟡",
+      "start": 16,
+      "end": 25,
+      "objective": "Villager friendships, heart events, marriage, children, festivals, birthdays, gifts, social links",
+      "templates": {
+        "tiktok": "{climax} 💕\n\nCASAMENTO / 10 CORAÇÕES: {villager} - {consequencia}\n\nParte {parte}/{total}\n\nSem spoilers do evento! 🤐\n\n#{hashtags}",
+        "reels": "{climax} 💕\n\nCASAMENTO / 10 CORAÇÕES: {villager} - {consequencia}\n\nParte {parte}/{total}\n\nChorou no evento? 😭\n\n#{hashtags}",
+        "shorts": { "title": "{climax} Marriage {gameName}", "description": "CASAMENTO / 10 CORAÇÕES: {villager} - {consequencia}\n\nParte {parte}/{total}\n\nChorou? 😭\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Quem você casou? 💍", "Melhor heart event? 💕", "Presente favorito do villager? 🎁", "Festival favorito? 🎪", "Filhos: quantos? 👶"],
+        "reels": ["Seu spouse? 👇", "Comenta o heart event 👇", "Marca quem PRECISA ver 📲", "Qual villager merece mais? 💕", "Evento que chorou? 😭"],
+        "shorts": ["Quem casaria? 👇", "Heart event fav? 💕", "Inscreva-se pro casamento! 🔔", "Sua reação: 👇", "Marca o par 📲"]
+      }
+    },
+    {
+      "name": "ENDGAME / PERFECTION / COMUNIDADE / MUSEU",
+      "emoji": "🟢",
+      "start": 26,
+      "end": 35,
+      "objective": "Perfection/100%, museum complete, community center/Junimo huts, golden clock, all achievements, multiplayer farm",
+      "templates": {
+        "tiktok": "{tensao} 🏆\n\nPERFECTION 100%: {consequencia} - Anos: {years} - Ouro: {gold}g\n\nParte {parte}/{total}\n\nQuem platinou: 'PERFECTION' 👇\n\n#{hashtags}",
+        "reels": "{tensao} 🏆\n\nPERFECTION 100%: {consequencia} - Anos: {years} - Ouro: {gold}g\n\nParte {parte}/{total}\n\nMuseu completo? 🏛️\n\n#{hashtags}",
+        "shorts": { "title": "{tensao} Perfection {gameName}", "description": "PERFECTION 100%: {consequencia} - Anos: {years} - Ouro: {gold}g\n\nParte {parte}/{total}\n\nMuseu completo? 🏛️\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Quantos anos pro 100%? 📅", "Museu completo? 🏛️", "Junimo huts: quantos? 🏠", "Multiplayer: quantos jogadores? 🤝", "Próximo cozy? 🗳️"],
+        "reels": ["Seu ano de perfection? 👇", "100% confirmado? ✅", "Fazenda dos sonhos? 🌾", "Próximo jogo cozy? 🗳️", "Compartilha a ilha 📲"],
+        "shorts": ["Quantos anos? 👇", "Ativa o sininho! 🔔", "Obrigado por assistir! ❤️", "Perfection feito? ✅", "Inscreva-se! 🔔"]
+      }
+    },
+    {
+      "name": "GUIAS / MODS / DECOR / EVERGREEN",
+      "emoji": "🔵",
+      "start": 36,
+      "end": 46,
+      "objective": "Crop guides, gift guides, layout templates, mod showcases, seasonal tips, cozy game recommendations, aesthetic builds",
+      "templates": {
+        "tiktok": "{evergreen} 💎\n\nGUIA {season}: {dica} - Lucro: {gold}g/dia\n\nParte {parte}/{total} (FINAL)\n\nSalva pra próxima estação! 💾\n\n#{hashtags}",
+        "reels": "{evergreen} 💎\n\nGUIA {season}: {dica} - Lucro: {gold}g/dia\n\nParte {parte}/{total} (FINAL)\n\nObrigado pelo aconchego! ❤️ Segue @vicecityclipe1\n\n#{hashtags}",
+        "shorts": { "title": "{evergreen} {gameName} Guide", "description": "GUIA {season}: {dica} - Lucro: {gold}g/dia\n\nParte {parte}/{total} (FINAL)\n\nObrigado! ❤️\n\n#{hashtags} #Shorts" }
+      },
+      "ctas": {
+        "tiktok": ["Salva esse guia! 💾", "Qual crop mais lucrativo? 💰", "Quer guia de presentes? 🗳️", "Já decorou pra festa? 🎉", "Compartilha sua fazenda 📲"],
+        "reels": ["Quanto lucro/dia? 💾", "Compartilha com o farmer 📲", "Segue pra mais cozy! 🌸", "Próximo guia? 🗳️", "Salva pra consultar 💾"],
+        "shorts": ["Qual próximo jogo? 👇", "Inscreva-se pra mais! 🔔", "Obrigado! ❤️", "Qual dica salvou? 👇", "Like se ajudou 👍"]
+      }
+    }
+  ],
+  "hashtags": {
+    "core": ["#CozyGames", "#CozyGaming", "#StardewValley", "#AnimalCrossing", "#DisneyDreamlightValley", "#FarmingSim", "#LifeSim"],
+    "niche": ["#CozyAesthetic", "#FarmLayout", "#VillagerGifts", "#HeartEvents", "#Marriage", "#Perfection", "#MuseumComplete", "#CommunityCenter", "#SeasonalDecor", "#CozyVibes", "#RelaxingGames", "#WholesomeGames"],
+    "platform": {
+      "tiktok": ["#CozyTikTok", "#StardewTikTok", "#AnimalCrossingTikTok", "#DreamlightValley", "#CozyGrove"],
+      "reels": ["#CozyReels", "#StardewReels", "#ACNHReels", "#GamingReels"],
+      "shorts": ["#CozyShorts", "#StardewShorts", "#CozyGamingShorts", "#GamingShorts"]
+    }
+  },
+  "keywords": ["cozy", "farming", "life sim", "villager", "marriage", "heart event", "gift", "festival", "season", "crop", "sprinkler", "decor", "furniture", "museum", "perfection", "community center", "junimo", "golden clock", "multiplayer", "relaxing", "wholesome", "aesthetic"],
+  "audioVibe": "Peaceful ambient, seasonal themes, festival music, heart event tracks, wedding music, rain sounds, fireplace crackle, night cricket chirps, cheerful daytime, accomplishment jingles"
+}
